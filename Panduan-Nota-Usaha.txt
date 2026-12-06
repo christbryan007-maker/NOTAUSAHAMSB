@@ -1,0 +1,11 @@
+NOTA USAHA — PANDUAN SINGKAT
+
+1. Jalankan Setup-Nota-Usaha.exe pada Windows 10 atau 11 64-bit dan ikuti petunjuk pemasangan.
+2. Buka Nota Usaha dari menu Start. Pilih Pengaturan usaha, pilih setiap usaha dan isi alamat, rekening, nama penerima, serta NPWP bila diperlukan. Simpan masing-masing.
+3. Pilih Buat invoice, pilih usaha, masukkan pelanggan, lalu tambah barang. Masukkan angka tanpa titik pemisah ribuan; gunakan titik untuk angka desimal.
+4. Periksa total. Gunakan Pratinjau PDF atau Simpan & buat PDF. Cetak PDF dari aplikasi pembaca PDF.
+5. Buka Riwayat untuk membuka atau menggandakan invoice. Gunakan Cadangkan data secara berkala dan simpan cadangan di lokasi lain. Pulihkan data mengganti seluruh data yang ada.
+
+PPN aktif untuk PT dan default 11%; persentasenya dapat diedit. Diskon barang berbentuk persen, sementara diskon invoice berbentuk rupiah. PPN dihitung dari subtotal setelah diskon dan sebelum ongkos kirim. Nilai PPN dibulatkan ke rupiah terdekat.
+
+Data disimpan lokal di folder %LOCALAPPDATA%\NotaUsaha. Menghapus aplikasi tidak menghapus data tersebut. Simpan cadangan sebelum memindahkan komputer. Installer belum ditandatangani secara digital dan mungkin memunculkan peringatan Windows. Aplikasi perlu diuji pada komputer tujuan sebelum digunakan untuk transaksi sebenarnya.

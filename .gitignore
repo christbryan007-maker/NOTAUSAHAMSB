@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# PyInstaller & Installer outputs
+build/
+dist/
+outputs/
+*.exe
+
+# Local databases & backups
+*.sqlite3
+*.db
+
+# Test / preview outputs
+*.pdf
+*-test-data/
+*-check/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
